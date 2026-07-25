@@ -1,5 +1,8 @@
 # 普通 app 开发参考
 
+如果是第一次为这个桌搭开发应用，建议先读按实际倾斜操作、Lua App 和原生动态模块
+分层整理的 [桌搭 App 开发指南](APP_DEVELOPMENT_GUIDE.md)。
+
 这个仓库是一组可直接放到设备 SD 卡运行的 Lua app 示例。每个 app 的 `package/`
 目录就是部署包，通常复制到设备的 `/sd/apps/<app-id>/` 后，launcher 重扫即可显示。
 
